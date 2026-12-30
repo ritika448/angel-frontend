@@ -1,0 +1,18 @@
+{
+  "name": "akshay-Vanshika-engagement",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  },
+  "dependencies": {
+    "lenis": "^1.3.32",
+    "three": "^0.188.0"
+  }
+}

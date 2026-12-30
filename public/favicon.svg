@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="sealBg" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#6b425a" />
+      <stop offset="65%" stop-color="#492f40" />
+      <stop offset="100%" stop-color="#331c2b" />
+    </radialGradient>
+    <linearGradient id="goldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5dfb0" />
+      <stop offset="50%" stop-color="#c9a35c" />
+      <stop offset="100%" stop-color="#9e7636" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer royal plum seal -->
+  <circle cx="32" cy="32" r="30" fill="url(#sealBg)" stroke="url(#goldRing)" stroke-width="2.5" />
+
+  <!-- Delicate inner filigree ring -->
+  <circle cx="32" cy="32" r="25.2" fill="none" stroke="#e7c785" stroke-opacity="0.48" stroke-width="1" stroke-dasharray="2.4 2.4" />
+
+  <!-- Top sparkle crest -->
+  <path d="M32 11.5 L33.3 15 L36.8 16.3 L33.3 17.6 L32 21.1 L30.7 17.6 L27.2 16.3 L30.7 15 Z" fill="#e7c785" />
+
+  <!-- A & V monogram -->
+  <text x="19" y="41" text-anchor="middle" fill="#fffaf4" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="600">A</text>
+  <text x="32" y="40" text-anchor="middle" fill="#e7c785" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">&amp;</text>
+  <text x="45" y="41" text-anchor="middle" fill="#fffaf4" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="600">V</text>
+
+  <!-- Subtle bottom heart -->
+  <path d="M32 51.5 C32 51.5 27.5 48.4 27.5 45.8 C27.5 44.3 28.7 43.3 30 43.3 C30.9 43.3 31.6 43.8 32 44.5 C32.4 43.8 33.1 43.3 34 43.3 C35.3 43.3 36.5 44.3 36.5 45.8 C36.5 48.4 32 51.5 32 51.5 Z" fill="#dca7a3" />
+</svg>
